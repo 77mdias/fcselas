@@ -1,0 +1,12 @@
+node_modules
+dist
+.pnpm-store
+render/
+
+# modelo original do Meshy: 135 MB (acima do limite do GitHub) e sidecar com URLs assinadas
+assets/3d/sela.glb
+assets/3d/sela_meta.json
+# material bruto baixado do Instagram da selaria (as fotos usadas estão em public/img)
+assets/instagram/
+# cita clientes da selaria pelo nome; fica fora enquanto o repositório for público
+briefing-fcselas.md
