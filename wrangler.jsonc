@@ -1,0 +1,11 @@
+{
+  // Site estático: só arquivos de dist/, sem código de Worker.
+  // Build: pnpm build. Deploy: npx wrangler deploy.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fcselas",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,17 @@
+# Quadros do filme: a URL leva ?v=FILM_VERSION (src/main.js), então podem ficar em cache para sempre.
+/film/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# JS e CSS do build têm hash no nome.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fotos e modelo 3D têm nome fixo: um dia de cache.
+/img/*
+  Cache-Control: public, max-age=86400
+/3d/*
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
