@@ -33,6 +33,8 @@ node --test
 | `blender/film.py` | Cena, luz e câmera do filme |
 | `public/film/` | Quadros do filme (180 desktop, 120 celular) |
 | `public/video/` | O mesmo filme em MP4 com todos os quadros-chave |
+| `public/favicon.*`, `public/icon-*`, `public/apple-touch-icon.png`, `public/site.webmanifest` | Favicon e ícones de app, feitos do monograma vetorizado (`public/favicon.svg`) |
+| `public/og-image.jpg` | Prévia de link (1200×630). As metatags apontam para `https://fcselas.com`: mudou o domínio, trocar no `<head>` do `index.html` |
 
 ## Refazer o filme
 
