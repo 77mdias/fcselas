@@ -1,0 +1,12 @@
+services:
+  web:
+    image: node:24-alpine
+    user: node
+    working_dir: /app
+    environment:
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+    command: sh -c "corepack pnpm install && corepack pnpm dev"
+    ports:
+      - "5183:5183"
+    volumes:
+      - .:/app:z
