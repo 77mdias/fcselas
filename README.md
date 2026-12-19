@@ -20,6 +20,15 @@ docker compose run --rm web corepack pnpm build
 node --test
 ```
 
+## Publicar na Cloudflare
+
+Site estático, sem variáveis nem segredos.
+
+- **Workers:** build `pnpm build`, deploy `npx wrangler deploy` (lê o `wrangler.jsonc`).
+- **Pages:** build `pnpm build`, diretório de saída `dist`.
+
+`public/_headers` define o cache (quadros do filme e arquivos com hash ficam em cache longo) e `public/404.html` é a página de rota inexistente. O Node do build vem do `.nvmrc`.
+
 ## Onde fica cada coisa
 
 | Caminho | O quê |
